@@ -16,14 +16,25 @@ public partial class FirstMvcContext : DbContext
     {
     }
 
-    public virtual DbSet<Major> Majors { get; set; }
     public virtual DbSet<Department> Departments { get; set; }
+
+    public virtual DbSet<Major> Majors { get; set; }
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         => optionsBuilder.UseSqlServer("Name=FirstMVCContext");
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
+        modelBuilder.Entity<Department>(entity =>
+        {
+            entity.HasKey(e => e.Id).HasName("PK_Table_1");
+
+            entity.ToTable("Department");
+
+            entity.Property(e => e.Id).HasColumnName("ID");
+            entity.Property(e => e.Title).HasMaxLength(250);
+        });
+
         modelBuilder.Entity<Major>(entity =>
         {
             entity.ToTable("Major");
