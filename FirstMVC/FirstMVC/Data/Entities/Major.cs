@@ -11,5 +11,5 @@ public partial class Major
 
     public decimal TotalCredit { get; set; }
 
-    public decimal? TotalTuitionFee { get; set; }
+    public decimal TotalTuitionFee { get; set; }
 }
