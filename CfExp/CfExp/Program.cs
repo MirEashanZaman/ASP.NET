@@ -1,6 +1,15 @@
+using CfExp.CF;
+using Microsoft.EntityFrameworkCore;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
+var cs = builder.Configuration.GetConnectionString("CFDbContext");
+builder.Services.AddDbContext<CFDbContext>(options =>options.UseSqlServer(cs));
+
 builder.Services.AddControllersWithViews();
 
 var app = builder.Build();
