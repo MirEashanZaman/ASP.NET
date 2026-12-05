@@ -40,9 +40,15 @@ public partial class FirstMvcContext : DbContext
             entity.ToTable("Major");
 
             entity.Property(e => e.Id).HasColumnName("ID");
+            entity.Property(e => e.DepartmentId).HasDefaultValue(1, "DF_Major_DepartmentId");
             entity.Property(e => e.Title).HasMaxLength(250);
             entity.Property(e => e.TotalCredit).HasColumnType("decimal(18, 2)");
             entity.Property(e => e.TotalTuitionFee).HasColumnType("decimal(18, 2)");
+
+            entity.HasOne(d => d.Department).WithMany(p => p.Majors)
+                .HasForeignKey(d => d.DepartmentId)
+                .OnDelete(DeleteBehavior.ClientSetNull)
+                .HasConstraintName("FK_Major_Department");
         });
 
         OnModelCreatingPartial(modelBuilder);
