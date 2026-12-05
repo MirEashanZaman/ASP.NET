@@ -1,6 +1,7 @@
 ﻿using FirstMVC.Data;
 using FirstMVC.Data.Entities;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 
 namespace FirstMVC.Controllers
 {
@@ -8,7 +9,7 @@ namespace FirstMVC.Controllers
     {
         public IActionResult Index()
         {
-            var departments = _context.Departments.ToList();
+            var departments = _context.Departments.Include(e => e.Majors).ToList();
             return View(departments);
         }
 
