@@ -8,6 +8,8 @@
         <th>Name</th>
         <th>Total Credits</th>
         <th>Total Tuition Fee</th>
+        <th>Per Credit Fee</th>
+        <th>Department</th>
     </tr>
     @foreach (var major in Model)
     {
@@ -20,6 +22,9 @@
                 <td>@major.TotalTuitionFee</td>
                 <td>
                     @(major.PerCreditFee)
+                </td>
+                <td>
+                    @major.Department.Title
                 </td>
             </tr>
         }
