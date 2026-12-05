@@ -8,7 +8,7 @@ namespace FirstMVC.Controllers
     {
         public IActionResult Index()
         {
-            var majors = _context.Majors.Where(e => e.PerCreditFee > 5500).ToList();
+            var majors = _context.Majors.Include(e => e.Department).ToList();
             return View(majors);
         }
 
