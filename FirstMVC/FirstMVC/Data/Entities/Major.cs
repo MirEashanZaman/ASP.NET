@@ -12,4 +12,8 @@ public partial class Major
     public decimal TotalCredit { get; set; }
 
     public decimal TotalTuitionFee { get; set; }
+
+    public int DepartmentId { get; set; }
+
+    public virtual Department Department { get; set; } = null!;
 }
