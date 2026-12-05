@@ -3,8 +3,24 @@
   "WorkspaceRootPath": "E:\\D\\ASP .NET\\FirstMVC\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|e:\\d\\asp .net\\firstmvc\\firstmvc\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|solutionrelative:firstmvc\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|e:\\d\\asp .net\\firstmvc\\firstmvc\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|solutionrelative:firstmvc\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|e:\\d\\asp .net\\firstmvc\\firstmvc\\controllers\\majorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|solutionrelative:firstmvc\\controllers\\majorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|e:\\d\\asp .net\\firstmvc\\firstmvc\\views\\major\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|solutionrelative:firstmvc\\views\\major\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|e:\\d\\asp .net\\firstmvc\\firstmvc\\data\\firstmvccontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|solutionrelative:firstmvc\\data\\firstmvccontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|e:\\d\\asp .net\\firstmvc\\firstmvc\\data\\entities\\major.partial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -13,14 +29,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|e:\\d\\asp .net\\firstmvc\\firstmvc\\data\\entities\\major.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|solutionrelative:firstmvc\\data\\entities\\major.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|e:\\d\\asp .net\\firstmvc\\firstmvc\\data\\firstmvccontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|solutionrelative:firstmvc\\data\\firstmvccontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|e:\\d\\asp .net\\firstmvc\\firstmvc\\views\\major\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|solutionrelative:firstmvc\\views\\major\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|e:\\d\\asp .net\\firstmvc\\firstmvc\\models\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -35,20 +43,12 @@
       "RelativeMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|solutionrelative:firstmvc\\data\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|e:\\d\\asp .net\\firstmvc\\firstmvc\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|solutionrelative:firstmvc\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|e:\\d\\asp .net\\firstmvc\\firstmvc\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|solutionrelative:firstmvc\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|e:\\d\\asp .net\\firstmvc\\firstmvc\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|solutionrelative:firstmvc\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|e:\\d\\asp .net\\firstmvc\\firstmvc\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|solutionrelative:firstmvc\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3AF77A55-0257-0222-397F-776A37B211B1}|FirstMVC\\FirstMVC.csproj|e:\\d\\asp .net\\firstmvc\\firstmvc\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -162,70 +162,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 3,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Major.Partial.cs",
-              "DocumentMoniker": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Data\\Entities\\Major.Partial.cs",
-              "RelativeDocumentMoniker": "FirstMVC\\Data\\Entities\\Major.Partial.cs",
-              "ToolTip": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Data\\Entities\\Major.Partial.cs",
-              "RelativeToolTip": "FirstMVC\\Data\\Entities\\Major.Partial.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T15:49:45.132Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Major.cs",
-              "DocumentMoniker": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Data\\Entities\\Major.cs",
-              "RelativeDocumentMoniker": "FirstMVC\\Data\\Entities\\Major.cs",
-              "ToolTip": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Data\\Entities\\Major.cs",
-              "RelativeToolTip": "FirstMVC\\Data\\Entities\\Major.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T15:14:11.628Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Views\\Department\\Index.cshtml",
-              "RelativeDocumentMoniker": "FirstMVC\\Views\\Department\\Index.cshtml",
-              "ToolTip": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Views\\Department\\Index.cshtml",
-              "RelativeToolTip": "FirstMVC\\Views\\Department\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-14T14:23:39.184Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Department.cs",
-              "DocumentMoniker": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Data\\Entities\\Department.cs",
-              "RelativeDocumentMoniker": "FirstMVC\\Data\\Entities\\Department.cs",
-              "ToolTip": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Data\\Entities\\Department.cs",
-              "RelativeToolTip": "FirstMVC\\Data\\Entities\\Department.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-30T13:37:40.665Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Program.cs",
-              "DocumentMoniker": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Program.cs",
-              "RelativeDocumentMoniker": "FirstMVC\\Program.cs",
-              "ToolTip": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Program.cs",
-              "RelativeToolTip": "FirstMVC\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-12T16:28:25.796Z"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 12,
@@ -240,33 +178,58 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "MajorController.cs",
               "DocumentMoniker": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Controllers\\MajorController.cs",
               "RelativeDocumentMoniker": "FirstMVC\\Controllers\\MajorController.cs",
               "ToolTip": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Controllers\\MajorController.cs",
               "RelativeToolTip": "FirstMVC\\Controllers\\MajorController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-14T17:22:27.05Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Views\\Major\\Index.cshtml",
               "RelativeDocumentMoniker": "FirstMVC\\Views\\Major\\Index.cshtml",
               "ToolTip": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Views\\Major\\Index.cshtml",
               "RelativeToolTip": "FirstMVC\\Views\\Major\\Index.cshtml",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-14T17:26:00.679Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "FirstMVC\\Views\\Department\\Index.cshtml",
+              "ToolTip": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "FirstMVC\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-14T14:23:39.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Major.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Data\\Entities\\Major.cs",
+              "RelativeDocumentMoniker": "FirstMVC\\Data\\Entities\\Major.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Data\\Entities\\Major.cs",
+              "RelativeToolTip": "FirstMVC\\Data\\Entities\\Major.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T15:14:11.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "FirstMvcContext.cs",
               "DocumentMoniker": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Data\\FirstMvcContext.cs",
               "RelativeDocumentMoniker": "FirstMVC\\Data\\FirstMvcContext.cs",
@@ -279,7 +242,56 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "FirstMVC\\Controllers\\DepartmentController.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "FirstMVC\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-14T14:04:10.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Program.cs",
+              "RelativeDocumentMoniker": "FirstMVC\\Program.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Program.cs",
+              "RelativeToolTip": "FirstMVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-12T16:28:25.796Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 9,
+              "Title": "Department.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Data\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "FirstMVC\\Data\\Entities\\Department.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Data\\Entities\\Department.cs",
+              "RelativeToolTip": "FirstMVC\\Data\\Entities\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-30T13:37:40.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Major.Partial.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Data\\Entities\\Major.Partial.cs",
+              "RelativeDocumentMoniker": "FirstMVC\\Data\\Entities\\Major.Partial.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Data\\Entities\\Major.Partial.cs",
+              "RelativeToolTip": "FirstMVC\\Data\\Entities\\Major.Partial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T15:49:45.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Views\\Department\\Edit.cshtml",
               "RelativeDocumentMoniker": "FirstMVC\\Views\\Department\\Edit.cshtml",
@@ -291,7 +303,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "Create.cshtml",
               "DocumentMoniker": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Views\\Department\\Create.cshtml",
               "RelativeDocumentMoniker": "FirstMVC\\Views\\Department\\Create.cshtml",
@@ -303,7 +315,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "StudentModel.cs",
               "DocumentMoniker": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Models\\StudentModel.cs",
               "RelativeDocumentMoniker": "FirstMVC\\Models\\StudentModel.cs",
@@ -312,18 +324,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-26T17:42:15.561Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "DepartmentController.cs",
-              "DocumentMoniker": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Controllers\\DepartmentController.cs",
-              "RelativeDocumentMoniker": "FirstMVC\\Controllers\\DepartmentController.cs",
-              "ToolTip": "E:\\D\\ASP .NET\\FirstMVC\\FirstMVC\\Controllers\\DepartmentController.cs",
-              "RelativeToolTip": "FirstMVC\\Controllers\\DepartmentController.cs",
-              "ViewState": "AgIAADEAAAAAAAAAAAAAwDsAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-14T14:04:10.903Z"
             },
             {
               "$type": "Document",
