@@ -1,0 +1,17 @@
+﻿@model List<Code_First_Task.CF.Department>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Id</th>
+        <th>Title</th>
+        <th>CourseCount</th>
+    </tr>
+    @foreach (var Dept in Model)
+    {
+        <tr>
+            <td>@Dept.Id</td>
+            <td>@Dept.Title</td>
+            <td>@Dept.CourseCount</td>
+        </tr>
+    }
+</table>
