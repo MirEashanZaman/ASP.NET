@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\D\\ASP .NET\\Code-First-Task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|e:\\d\\asp .net\\code-first-task\\code-first-task\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|solutionrelative:code-first-task\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|e:\\d\\asp .net\\code-first-task\\code-first-task\\cf\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|solutionrelative:code-first-task\\cf\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|e:\\d\\asp .net\\code-first-task\\code-first-task\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|solutionrelative:code-first-task\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Migrations\\20261206191735_CompleteTask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Code-First-Task\\Migrations\\20261206191735_CompleteTask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|e:\\d\\asp .net\\code-first-task\\code-first-task\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|solutionrelative:code-first-task\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|e:\\d\\asp .net\\code-first-task\\code-first-task\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|solutionrelative:code-first-task\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|e:\\d\\asp .net\\code-first-task\\code-first-task\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|solutionrelative:code-first-task\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Migrations\\20261206190803_UpdateEmployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Code-First-Task\\Migrations\\20261206190803_UpdateEmployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|e:\\d\\asp .net\\code-first-task\\code-first-task\\cf\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|solutionrelative:code-first-task\\cf\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Migrations\\20261206190447_InitCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Code-First-Task\\Migrations\\20261206190447_InitCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Data\\CodeFirstTaskDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Code-First-Task\\Data\\CodeFirstTaskDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|e:\\d\\asp .net\\code-first-task\\code-first-task\\cf\\codefirsttaskdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|solutionrelative:code-first-task\\cf\\codefirsttaskdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|e:\\d\\asp .net\\code-first-task\\code-first-task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|solutionrelative:code-first-task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|e:\\d\\asp .net\\code-first-task\\code-first-task\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FE6DC6CB-8CDC-446A-B4F2-D571710845CE}|Code-First-Task\\Code-First-Task.csproj|solutionrelative:code-first-task\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20261206191735_CompleteTask.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Migrations\\20261206191735_CompleteTask.cs",
+              "RelativeDocumentMoniker": "Code-First-Task\\Migrations\\20261206191735_CompleteTask.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Migrations\\20261206191735_CompleteTask.cs",
+              "RelativeToolTip": "Code-First-Task\\Migrations\\20261206191735_CompleteTask.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T19:17:35.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "Code-First-Task\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "Code-First-Task\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T19:14:31.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "Code-First-Task\\Views\\Department\\Index.cshtml",
+              "ToolTip": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "Code-First-Task\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T19:13:48.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Code-First-Task\\Controllers\\EmployeeController.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Code-First-Task\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAcwAsAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T19:12:16.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "Code-First-Task\\Controllers\\DepartmentController.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "Code-First-Task\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T19:09:20.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Department.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\CF\\Department.cs",
+              "RelativeDocumentMoniker": "Code-First-Task\\CF\\Department.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\CF\\Department.cs",
+              "RelativeToolTip": "Code-First-Task\\CF\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:13:44.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "Code-First-Task\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "Code-First-Task\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-06T19:15:18.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20261206190803_UpdateEmployee.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Migrations\\20261206190803_UpdateEmployee.cs",
+              "RelativeDocumentMoniker": "Code-First-Task\\Migrations\\20261206190803_UpdateEmployee.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Migrations\\20261206190803_UpdateEmployee.cs",
+              "RelativeToolTip": "Code-First-Task\\Migrations\\20261206190803_UpdateEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T19:08:03.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20261206190447_InitCreate.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Migrations\\20261206190447_InitCreate.cs",
+              "RelativeDocumentMoniker": "Code-First-Task\\Migrations\\20261206190447_InitCreate.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Migrations\\20261206190447_InitCreate.cs",
+              "RelativeToolTip": "Code-First-Task\\Migrations\\20261206190447_InitCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T19:04:47.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CodeFirstTaskDbContext.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\CF\\CodeFirstTaskDbContext.cs",
+              "RelativeDocumentMoniker": "Code-First-Task\\CF\\CodeFirstTaskDbContext.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\CF\\CodeFirstTaskDbContext.cs",
+              "RelativeToolTip": "Code-First-Task\\CF\\CodeFirstTaskDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:28:13.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\CF\\Employee.cs",
+              "RelativeDocumentMoniker": "Code-First-Task\\CF\\Employee.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\CF\\Employee.cs",
+              "RelativeToolTip": "Code-First-Task\\CF\\Employee.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:24:11.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CodeFirstTaskDbContext.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Data\\CodeFirstTaskDbContext.cs",
+              "RelativeDocumentMoniker": "Code-First-Task\\Data\\CodeFirstTaskDbContext.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Data\\CodeFirstTaskDbContext.cs",
+              "RelativeToolTip": "Code-First-Task\\Data\\CodeFirstTaskDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:22:08.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Program.cs",
+              "RelativeDocumentMoniker": "Code-First-Task\\Program.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\Program.cs",
+              "RelativeToolTip": "Code-First-Task\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:17:23.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Code-First-Task\\appsettings.Development.json",
+              "ToolTip": "E:\\D\\ASP .NET\\Code-First-Task\\Code-First-Task\\appsettings.Development.json",
+              "RelativeToolTip": "Code-First-Task\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-06T18:14:59.488Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
