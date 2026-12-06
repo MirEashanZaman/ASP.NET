@@ -1,0 +1,23 @@
+﻿@model List<Code_First_Task.CF.Employee>
+
+<a asp-action="Create" class="btn btn-primary mb-2">Add New Employee</a>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Id</th>
+        <th>FullName</th>
+        <th>Designation</th>
+        <th>Department</th>
+        <th>Salary</th>
+    </tr>
+    @foreach (var Emp in Model)
+    {
+        <tr>
+            <td>@Emp.Id</td>
+            <td>@Emp.FullName</td>
+            <td>@Emp.Designation</td>
+            <td>@Emp.Department?.Title</td>
+            <td>@Emp.Salary</td>
+        </tr>
+    }
+</table>
