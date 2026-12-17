@@ -8,11 +8,27 @@ namespace FirstMVC.Controllers
     {
         public IActionResult Index()
         {
+            var name = HttpContext.Session.GetString("Name") ?? "Not Found";
+            if (name != "Not Found")
+            {
+                return RedirectToAction("Index", "Home");
+            }
             return View();
         }
 
         public IActionResult Privacy()
         {
+            var name = HttpContext.Session.GetString("Name") ?? "Not Found";
+            if (name != "Not Found")
+            {
+                return RedirectToAction("Index", "Account");
+            }
+
+            var role = HttpContext.Session.GetString("Role") ?? "Not Found";
+            if (role != "Admin")
+            {
+                return RedirectToAction("Index", "Home");
+            }
             return View();
         }
 
