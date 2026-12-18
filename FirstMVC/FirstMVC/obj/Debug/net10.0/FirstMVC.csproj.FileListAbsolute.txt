@@ -445,3 +445,15 @@ E:\D\ASP .NET\FirstMVC\FirstMVC\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Scri
 E:\D\ASP .NET\FirstMVC\FirstMVC\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
 E:\D\ASP .NET\FirstMVC\FirstMVC\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
 E:\D\ASP .NET\FirstMVC\FirstMVC\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+E:\D\ASP .NET\FirstMVC\FirstMVC\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+E:\D\ASP .NET\FirstMVC\FirstMVC\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+E:\D\ASP .NET\FirstMVC\FirstMVC\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+E:\D\ASP .NET\FirstMVC\FirstMVC\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+E:\D\ASP .NET\FirstMVC\FirstMVC\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+E:\D\ASP .NET\FirstMVC\FirstMVC\bin\Debug\net10.0\FirstMVC.runtimeconfig.dev.json
+E:\D\ASP .NET\FirstMVC\FirstMVC\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+E:\D\ASP .NET\FirstMVC\FirstMVC\obj\Debug\net10.0\scopedcss\scopedcss.cache
+E:\D\ASP .NET\FirstMVC\FirstMVC\obj\Debug\net10.0\compressed\lvz3fe4be4-{0}-rjdcloqhyr-rjdcloqhyr.gz
+E:\D\ASP .NET\FirstMVC\FirstMVC\obj\Debug\net10.0\compressed\rgcm2sxak6-{0}-9ucghg6z16-9ucghg6z16.gz
+E:\D\ASP .NET\FirstMVC\FirstMVC\obj\Debug\net10.0\compressed\8baa6l37a7-{0}-j1ysqm8v3j-j1ysqm8v3j.gz
+E:\D\ASP .NET\FirstMVC\FirstMVC\obj\Debug\net10.0\compressed\hrzb6zs437-{0}-s4lgjzma9z-s4lgjzma9z.gz
