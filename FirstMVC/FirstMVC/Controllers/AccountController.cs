@@ -1,16 +1,24 @@
-﻿using FirstMVC.Data;
+﻿
+using FirstMVC.Data;
 using FirstMVC.Models;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Authentication;
+using System.Security.Claims;
 
 namespace FirstMVC.Controllers
 {
-    public class AccountController(FirstMvcContext _context) : Controller
+    public class AccountController : Controller
     {
+        private readonly FirstMvcContext _context;
+
+        public AccountController(FirstMvcContext context)
+        {
+            _context = context;
+        }
+
         public IActionResult Index()
         {
-            var name = Request.Cookies["Name"] ?? "Not Found";
-
-            if (name != "Not Found")
+            if (User.Identity != null && User.Identity.IsAuthenticated)
             {
                 return RedirectToAction("Index", "Home");
             }
@@ -19,10 +27,12 @@ namespace FirstMVC.Controllers
         }
 
         [HttpPost]
-        public IActionResult Index(LoginModel model)
+        public async Task<IActionResult> Index(LoginModel model)
         {
-            if (ModelState.IsValid == false)
+            if (!ModelState.IsValid)
+            {
                 return View(model);
+            }
 
             var ui = _context.UserInfos.FirstOrDefault(e =>
                 e.Email == model.Email &&
@@ -34,20 +44,31 @@ namespace FirstMVC.Controllers
                 return View(model);
             }
 
-            CookieOptions options = new CookieOptions
+            var claims = new List<Claim>
             {
-                Expires = DateTime.Now.AddDays(7)
+                new Claim(ClaimTypes.Name, ui.Name),
+                new Claim(ClaimTypes.Email, ui.Email),
+                new Claim(ClaimTypes.Role, ui.Role)
             };
 
-            Response.Cookies.Append("Name", ui.Name, options);
-            Response.Cookies.Append("Role", ui.Role, options);
+            var identity = new ClaimsIdentity(claims, "MyApp");
+            var principal = new ClaimsPrincipal(identity);
+
+            await HttpContext.SignInAsync("MyApp", principal);
 
             return RedirectToAction("Index", "Home");
         }
 
-        public IActionResult Logout()
+        public async Task<IActionResult> Logout()
         {
+            await HttpContext.SignOutAsync("MyApp");
+
             return RedirectToAction("Index", "Account");
+        }
+
+        public IActionResult AccessDenied()
+        {
+            return View();
         }
     }
 }
