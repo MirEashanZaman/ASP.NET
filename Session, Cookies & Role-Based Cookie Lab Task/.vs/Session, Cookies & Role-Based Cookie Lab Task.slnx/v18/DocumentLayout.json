@@ -1,0 +1,272 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|e:\\d\\asp .net\\session, cookies \u0026 role-based cookie lab task\\session, cookies \u0026 role-based cookie lab task\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|solutionrelative:session, cookies \u0026 role-based cookie lab task\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|e:\\d\\asp .net\\session, cookies \u0026 role-based cookie lab task\\session, cookies \u0026 role-based cookie lab task\\views\\dashboard\\management.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|solutionrelative:session, cookies \u0026 role-based cookie lab task\\views\\dashboard\\management.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|e:\\d\\asp .net\\session, cookies \u0026 role-based cookie lab task\\session, cookies \u0026 role-based cookie lab task\\views\\dashboard\\adminonly.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|solutionrelative:session, cookies \u0026 role-based cookie lab task\\views\\dashboard\\adminonly.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|e:\\d\\asp .net\\session, cookies \u0026 role-based cookie lab task\\session, cookies \u0026 role-based cookie lab task\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|solutionrelative:session, cookies \u0026 role-based cookie lab task\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|e:\\d\\asp .net\\session, cookies \u0026 role-based cookie lab task\\session, cookies \u0026 role-based cookie lab task\\views\\statedemo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|solutionrelative:session, cookies \u0026 role-based cookie lab task\\views\\statedemo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|e:\\d\\asp .net\\session, cookies \u0026 role-based cookie lab task\\session, cookies \u0026 role-based cookie lab task\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|solutionrelative:session, cookies \u0026 role-based cookie lab task\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|e:\\d\\asp .net\\session, cookies \u0026 role-based cookie lab task\\session, cookies \u0026 role-based cookie lab task\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|solutionrelative:session, cookies \u0026 role-based cookie lab task\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|e:\\d\\asp .net\\session, cookies \u0026 role-based cookie lab task\\session, cookies \u0026 role-based cookie lab task\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|solutionrelative:session, cookies \u0026 role-based cookie lab task\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|e:\\d\\asp .net\\session, cookies \u0026 role-based cookie lab task\\session, cookies \u0026 role-based cookie lab task\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|solutionrelative:session, cookies \u0026 role-based cookie lab task\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|e:\\d\\asp .net\\session, cookies \u0026 role-based cookie lab task\\session, cookies \u0026 role-based cookie lab task\\controllers\\statedemocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|solutionrelative:session, cookies \u0026 role-based cookie lab task\\controllers\\statedemocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|e:\\d\\asp .net\\session, cookies \u0026 role-based cookie lab task\\session, cookies \u0026 role-based cookie lab task\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|solutionrelative:session, cookies \u0026 role-based cookie lab task\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|e:\\d\\asp .net\\session, cookies \u0026 role-based cookie lab task\\session, cookies \u0026 role-based cookie lab task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|solutionrelative:session, cookies \u0026 role-based cookie lab task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|e:\\d\\asp .net\\session, cookies \u0026 role-based cookie lab task\\session, cookies \u0026 role-based cookie lab task\\session, cookies \u0026 role-based cookie lab task.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|solutionrelative:session, cookies \u0026 role-based cookie lab task\\session, cookies \u0026 role-based cookie lab task.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|e:\\d\\asp .net\\session, cookies \u0026 role-based cookie lab task\\session, cookies \u0026 role-based cookie lab task\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{26459B3B-DEBC-46D0-B9F9-BF131D9CE68E}|Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj|solutionrelative:session, cookies \u0026 role-based cookie lab task\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAuwCcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-21T12:36:51.373Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Controllers\\AccountController.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAUwA8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T12:33:33.006Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Account\\Index.cshtml",
+              "RelativeDocumentMoniker": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Account\\Index.cshtml",
+              "ToolTip": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Account\\Index.cshtml",
+              "RelativeToolTip": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Account\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwB4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-21T13:04:07.466Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Management.cshtml",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Dashboard\\Management.cshtml",
+              "RelativeDocumentMoniker": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Dashboard\\Management.cshtml",
+              "ToolTip": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Dashboard\\Management.cshtml",
+              "RelativeToolTip": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Dashboard\\Management.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-21T12:37:54.038Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminOnly.cshtml",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Dashboard\\AdminOnly.cshtml",
+              "RelativeDocumentMoniker": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Dashboard\\AdminOnly.cshtml",
+              "ToolTip": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Dashboard\\AdminOnly.cshtml",
+              "RelativeToolTip": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Dashboard\\AdminOnly.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-21T12:37:18.133Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\_ViewImports.cshtml",
+              "ToolTip": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-21T12:45:58.585Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Account\\AccessDenied.cshtml",
+              "ToolTip": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-21T12:35:48.283Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\StateDemo\\Index.cshtml",
+              "RelativeDocumentMoniker": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\StateDemo\\Index.cshtml",
+              "ToolTip": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\StateDemo\\Index.cshtml",
+              "RelativeToolTip": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Views\\StateDemo\\Index.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAuwDEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-21T12:32:06.725Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Controllers\\DashboardController.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T12:36:14.476Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StateDemoController.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Controllers\\StateDemoController.cs",
+              "RelativeDocumentMoniker": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Controllers\\StateDemoController.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Controllers\\StateDemoController.cs",
+              "RelativeToolTip": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Controllers\\StateDemoController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAuwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T12:31:05.581Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Models\\LoginModel.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Models\\LoginModel.cs",
+              "RelativeToolTip": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Models\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T12:33:06.246Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Program.cs",
+              "RelativeDocumentMoniker": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Program.cs",
+              "ToolTip": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Program.cs",
+              "RelativeToolTip": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Program.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAuwDgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T12:30:40.137Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Session, Cookies \u0026 Role-Based Cookie Lab Task",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj",
+              "RelativeDocumentMoniker": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj",
+              "ToolTip": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj",
+              "RelativeToolTip": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-21T12:49:58.279Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Session, Cookies \u0026 Role-Based Cookie Lab Task"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\appsettings.json",
+              "RelativeDocumentMoniker": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\appsettings.json",
+              "ToolTip": "E:\\D\\ASP .NET\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\Session, Cookies \u0026 Role-Based Cookie Lab Task\\appsettings.json",
+              "RelativeToolTip": "Session, Cookies \u0026 Role-Based Cookie Lab Task\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-21T12:45:52.202Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
