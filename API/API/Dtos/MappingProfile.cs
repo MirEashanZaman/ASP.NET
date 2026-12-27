@@ -1,12 +1,6 @@
-﻿using System;
-using System.Collections.Generic;
+﻿
 using AutoMapper;
 using API.Data.Entities;
-using API.Data;
-using Microsoft.AspNetCore.Http;
-using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
-using API.Dtos;
 
 namespace API.Dtos
 {
@@ -14,7 +8,21 @@ namespace API.Dtos
     {
         public MappingProfile()
         {
-            CreateMap<Student, StudentDto>().ForMember(d=>d.FullName,s=>s.MapFrom(e=>e.Name));
+            CreateMap<Student, StudentDto>()
+                .ForMember(
+                    dest => dest.FullName,
+                    opt => opt.MapFrom(src => src.Name)
+                )
+                .ForMember(
+                    dest => dest.DepartmentTitle,
+                    opt => opt.MapFrom(src => src.Department.Title)
+                );
+
+            CreateMap<Employee, EmployeeDto>()
+                .ForMember(
+                    dest => dest.DepartmentName,
+                    opt => opt.MapFrom(src => src.Department.Title)
+                );
         }
     }
 }
