@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Code-First-Task")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+76206dfc57f700ae52b86e369bd81eaa3a65fb08")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+849600cc5ebb6d7d170c9630addc4b0ab68d53c0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Code-First-Task")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Code-First-Task")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
